@@ -1,0 +1,23 @@
+com.example.lab13
+color accent
+color brand
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable panel
+id btnDemo
+id btnMap
+id map
+id mapStatus
+id tvLat
+id tvLon
+id tvStatus
+layout activity_main
+layout activity_maps
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string google_maps_key
+style Theme_Lab13
+xml backup_rules
+xml data_extraction_rules
+xml network_security_config

@@ -1,0 +1,207 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.lab13"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+11-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:3:5-79
+11-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:3:22-76
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:4:5-81
+12-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:4:22-78
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:5:5-67
+13-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:5:22-64
+14    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+14-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:6:5-75
+14-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:6:22-72
+15    <!-- Include required permissions for Google Maps API to run. -->
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+16-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:20:5-78
+16-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:20:22-76
+17
+18    <uses-feature
+18-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:22:5-24:33
+19        android:glEsVersion="0x00020000"
+19-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:23:8-40
+20        android:required="true" />
+20-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:24:8-31
+21
+22    <queries>
+22-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:27:5-30:15
+23
+24        <!-- Needs to be explicitly declared on Android R+ -->
+25        <package android:name="com.google.android.apps.maps" />
+25-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:29:7-61
+25-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:29:16-59
+26    </queries>
+27
+28    <permission
+28-->[androidx.core:core:1.18.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c00de11e20a76202caacf4d34cbaa457\workspace\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+29        android:name="com.example.lab13.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+29-->[androidx.core:core:1.18.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c00de11e20a76202caacf4d34cbaa457\workspace\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+30        android:protectionLevel="signature" />
+30-->[androidx.core:core:1.18.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c00de11e20a76202caacf4d34cbaa457\workspace\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+31
+32    <uses-permission android:name="com.example.lab13.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+32-->[androidx.core:core:1.18.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c00de11e20a76202caacf4d34cbaa457\workspace\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+32-->[androidx.core:core:1.18.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c00de11e20a76202caacf4d34cbaa457\workspace\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+33
+34    <application
+34-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:5-21:19
+35        android:allowBackup="true"
+35-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:18-44
+36        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+36-->[androidx.core:core:1.18.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c00de11e20a76202caacf4d34cbaa457\workspace\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+37        android:dataExtractionRules="@xml/data_extraction_rules"
+37-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:45-101
+38        android:debuggable="true"
+39        android:extractNativeLibs="false"
+39-->INJECTED
+40        android:fullBackupContent="@xml/backup_rules"
+40-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:102-147
+41        android:icon="@mipmap/ic_launcher"
+41-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:148-182
+42        android:label="@string/app_name"
+42-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:183-215
+43        android:networkSecurityConfig="@xml/network_security_config"
+43-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:216-276
+44        android:roundIcon="@mipmap/ic_launcher_round"
+44-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:277-322
+45        android:supportsRtl="true"
+45-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:323-349
+46        android:theme="@style/Theme.Lab13"
+46-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:350-384
+47        android:usesCleartextTraffic="true" >
+47-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:8:385-420
+48        <meta-data
+48-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:9:9-11:55
+49            android:name="com.google.android.geo.API_KEY"
+49-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:10:13-58
+50            android:value="@string/google_maps_key" />
+50-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:11:13-52
+51
+52        <activity
+52-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:13:9-75
+53            android:name="com.example.lab13.MapsActivity"
+53-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:13:19-47
+54            android:exported="false" />
+54-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:13:48-72
+55        <activity
+55-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:14:9-19:20
+56            android:name="com.example.lab13.MainActivity"
+56-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:14:19-47
+57            android:exported="true" >
+57-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:14:48-71
+58            <intent-filter>
+58-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:15:13-18:29
+59                <action android:name="android.intent.action.MAIN" />
+59-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:16:17-68
+59-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:16:25-66
+60
+61                <category android:name="android.intent.category.LAUNCHER" />
+61-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:17:17-76
+61-->C:\Users\User\Documents\Web and mobile 2\android-cert\Lab13\app\src\main\AndroidManifest.xml:17:27-74
+62            </intent-filter>
+63        </activity>
+64
+65        <!-- Needs to be explicitly declared on P+ -->
+66        <uses-library
+66-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:7-86
+67            android:name="org.apache.http.legacy"
+67-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:21-58
+68            android:required="false" />
+68-->[com.google.android.gms:play-services-maps:19.2.0] C:\Users\User\.gradle\caches\9.3.1\transforms\241b9866e4d00f0e389905d2b0ef77b2\workspace\transformed\play-services-maps-19.2.0\AndroidManifest.xml:33:59-83
+69
+70        <activity
+70-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\User\.gradle\caches\9.3.1\transforms\6dd183d8b052f9b50b80feec5fe4b714\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+71            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+71-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\User\.gradle\caches\9.3.1\transforms\6dd183d8b052f9b50b80feec5fe4b714\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+72            android:exported="false"
+72-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\User\.gradle\caches\9.3.1\transforms\6dd183d8b052f9b50b80feec5fe4b714\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+73            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+73-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\User\.gradle\caches\9.3.1\transforms\6dd183d8b052f9b50b80feec5fe4b714\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+74
+75        <meta-data
+75-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\78d6cb66f5d7429f49613c128470a715\workspace\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+76            android:name="com.google.android.gms.version"
+76-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\78d6cb66f5d7429f49613c128470a715\workspace\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+77            android:value="@integer/google_play_services_version" />
+77-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\78d6cb66f5d7429f49613c128470a715\workspace\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+78
+79        <provider
+79-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+80            android:name="androidx.startup.InitializationProvider"
+80-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+81            android:authorities="com.example.lab13.androidx-startup"
+81-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+82            android:exported="false" >
+82-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+83            <meta-data
+83-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+84-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+85                android:value="androidx.startup" />
+85-->[androidx.emoji2:emoji2:1.3.0] C:\Users\User\.gradle\caches\9.3.1\transforms\2483921e3e64c3f66ba149794098be29\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\User\.gradle\caches\9.3.1\transforms\092243a722e9f40806e6e1f1eee9854b\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+87-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\User\.gradle\caches\9.3.1\transforms\092243a722e9f40806e6e1f1eee9854b\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+88                android:value="androidx.startup" />
+88-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\User\.gradle\caches\9.3.1\transforms\092243a722e9f40806e6e1f1eee9854b\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+91                android:value="androidx.startup" />
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+92        </provider>
+93
+94        <receiver
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+95            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+96            android:directBootAware="false"
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+97            android:enabled="true"
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+98            android:exported="true"
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+99            android:permission="android.permission.DUMP" >
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+101                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+104                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+107                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+110                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\User\.gradle\caches\9.3.1\transforms\c8608f6b1cd4c4e308e1a19dfbdd0f0d\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+111            </intent-filter>
+112        </receiver>
+113    </application>
+114
+115</manifest>

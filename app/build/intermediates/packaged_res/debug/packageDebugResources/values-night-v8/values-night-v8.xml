@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Lab13" parent="Theme.MaterialComponents.DayNight.NoActionBar"><item name="colorPrimary">#2F6F73</item><item name="colorPrimaryVariant">#184B4F</item><item name="colorSecondary">#E9A23B</item></style>
+</resources>
