@@ -4,9 +4,8 @@ Realtime GPS is a small Android app that records live coordinates and opens a ma
 
 ## Screenshots
 
-![GPS sender](docs/screenshots/gps-send.png)
+<img width="1080" height="2400" alt="gps-send" src="https://github.com/user-attachments/assets/c86ed469-db77-436b-b038-ce62c4ae0816" />
 
-![Map positions](docs/screenshots/map-positions.png)
 
 ## Overview
 
